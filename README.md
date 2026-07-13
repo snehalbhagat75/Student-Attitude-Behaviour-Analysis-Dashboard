@@ -19,7 +19,7 @@ This Power BI dashboard analyzes student behavior, academic performance, study h
 * Average Salary Expectation
 * Average Daily Study Time
 
-## Dashboard Insights
+
 
 ### Academic Performance Analysis
 
@@ -58,11 +58,6 @@ This Power BI dashboard analyzes student behavior, academic performance, study h
 * Dashboard Design
 * Business Insight Generation
 
-## Dashboard Preview
 
-(Add dashboard screenshot here)
 
-## Author
 
-Snehal Bhagat
-Aspiring Data Analyst
